@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Unused heavy source videos — not referenced by the site, kept locally only
+assets/reel-1-leads.mp4
+assets/reel-2-languages.mp4
+assets/reel-5-founder.mp4
+assets/reel-3-automation.mp4
+assets/reel-4-compare.mp4
